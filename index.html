@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock–Paper–Scissors–Lizard–Spock</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main>
+        <div class="scoreBoard">
+
+            <div>
+                <label for="userScore">User Score : </label>
+                <input type="number" id="userScore" value="0" readonly>
+            </div>
+            <div>
+                <label for="computerScore">Computer Score</label>
+                <input type="number" id="computerScore" value="0" readonly>
+            </div>
+        </div>
+
+        <div class="result">
+            <div style="display: flex;gap:2rem" id="bothSelection">
+                <div class="imgStyle Rock" id="userSelection">
+                    <img src="">
+                </div>
+                <div class="imgStyle Rock" id="computerSelection">
+                    <img src="" id="computerSelectionImg">
+                </div>
+            </div>
+
+            <button id="again">Next Move</button>
+            <p id="whoWon"></p>
+        </div>
+
+
+        <div class="container">
+            <div class="line1 line">
+                <section data-action="Rock" class="imgStyle Rock">
+                    <img src="images/Rock.svg">
+                </section>
+            </div>
+
+            <div class="line2 line">
+                <section data-action="Paper" class="imgStyle Paper">
+                    <img src="images/Paper.svg">
+                </section>
+                <section data-action="Scissors" class="imgStyle Scissors">
+                    <img src="images/Scissors.svg">
+                </section>
+            </div>
+
+            <div class="line3 line">
+                <section data-action="Lizard" class="imgStyle Lizard">
+                    <img src="images/Lizard.svg">
+                </section>
+                <section data-action="Spock" class="imgStyle Spock">
+                    <img src="images/Spock.svg">
+                </section>
+            </div>
+
+        </div>
+    </main>
+
+
+
+    <script src="script.js"> </script>
+</body>
+
+</html>

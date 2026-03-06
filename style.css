@@ -1,0 +1,125 @@
+  * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: sans-serif;
+  }
+
+  body {
+      background-color: #192648;
+
+  }
+
+  .container {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+  }
+
+  .imgStyle {
+      background-color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2rem;
+      padding: 2rem;
+      border: 17px solid;
+      border-radius: 50%;
+      cursor: pointer;
+  }
+
+  input {
+      width: 60px;
+      font-size: 1.3rem;
+      border: none;
+      height: 35px;
+      background-color: black;
+      color: white;
+      text-align: center;
+      font-size: 1.5rem;
+      border-radius: 1rem;
+      padding-left: .9rem;
+  }
+
+  label {
+      color: black;
+      font-size: 1.3rem;
+  }
+
+  .scoreBoard {
+      display: flex;
+      align-items: center;
+      gap: 2rem;
+      justify-content: space-around;
+      background-color: white;
+      padding: 2rem;
+      border-radius: 1rem;
+  }
+
+  main {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      padding: 10rem;
+      gap: 6rem;
+  }
+
+  .line {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+  }
+
+  .line2 {
+      gap: 14rem;
+  }
+
+  .line3 {
+      gap: 6rem;
+      padding-top: 4rem;
+  }
+
+  .Rock {
+      border-color: #D83451
+  }
+
+  .Paper {
+      border-color: #4963FF
+  }
+
+  .Lizard {
+      border-color: #8853EB
+  }
+
+  .Spock {
+      border-color: #3DB5D4;
+  }
+
+  .Scissors {
+      border-color: #F19E15
+  }
+
+  .result {
+      display: flex;
+      flex-direction: column;
+      gap: 5rem;
+      display: none;
+      align-items: center;
+      justify-content: center;
+  }
+
+  #again {
+      width: 200px;
+      padding: 1rem;
+      border: none;
+      border-radius: 1rem;
+      font-size: 1.2rem;
+      background-color: yellow;
+  }
+
+  #whoWon {
+      color: white;
+      font-size: 2.5rem;
+      font-weight: 700;
+  }
